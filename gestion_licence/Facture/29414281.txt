@@ -1,0 +1,21 @@
+
+         Magasin Hassan 
+	 Tel: +237 652 58 45 85
+	 Adressse: Yaounde
+*****************************************
+        Nom du client: Fotso
+        Tel du client : 698541245
+        Numéro Facture : 29414281		
+	Date:29/07/2024
+*****************************************
+    	Nom produit: 	Quandité:	Prix:
+*****************************************
+        
+lenevo_recro:	1:	12500
+Iphone 13pm256:	1:	920000
+*****************************************
+Montant Facture: 		 932500.0
+Montant Ht : 		 179506.25
+Montant Net à Payer: 		 885875.0
+*****************************************
+        
